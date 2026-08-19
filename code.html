@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>RecipeBox - My Recipes</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        @import url('https://fonts.googleapis.com/css2?family=Geist:wght@400;600;700&display=swap');
+        
+        .material-symbols-outlined {
+          font-variation-settings:
+          'FILL' 0,
+          'wght' 400,
+          'GRAD' 0,
+          'opsz' 24
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "primary": "#855300",
+                      "error-container": "#ffdad6",
+                      "on-secondary": "#ffffff",
+                      "on-primary": "#ffffff",
+                      "primary-fixed": "#ffddb8",
+                      "surface-container-high": "#dce9ff",
+                      "on-surface": "#0b1c30",
+                      "on-tertiary-fixed": "#001e2d",
+                      "tertiary-fixed-dim": "#7fd0ff",
+                      "surface-container-low": "#eff4ff",
+                      "on-tertiary": "#ffffff",
+                      "on-primary-fixed": "#2a1700",
+                      "on-secondary-fixed-variant": "#3f465c",
+                      "on-primary-container": "#613b00",
+                      "tertiary-container": "#1abdff",
+                      "on-secondary-fixed": "#131b2e",
+                      "on-tertiary-container": "#004966",
+                      "surface-container": "#e5eeff",
+                      "surface": "#f8f9ff",
+                      "inverse-primary": "#ffb95f",
+                      "surface-variant": "#d3e4fe",
+                      "on-secondary-container": "#5c647a",
+                      "on-error-container": "#93000a",
+                      "on-error": "#ffffff",
+                      "surface-bright": "#f8f9ff",
+                      "outline": "#867461",
+                      "background": "#f8f9ff",
+                      "surface-container-lowest": "#ffffff",
+                      "secondary-fixed": "#dae2fd",
+                      "inverse-on-surface": "#eaf1ff",
+                      "secondary": "#565e74",
+                      "primary-fixed-dim": "#ffb95f",
+                      "on-primary-fixed-variant": "#653e00",
+                      "outline-variant": "#d8c3ad",
+                      "on-tertiary-fixed-variant": "#004c6a",
+                      "surface-tint": "#855300",
+                      "on-surface-variant": "#534434",
+                      "secondary-fixed-dim": "#bec6e0",
+                      "primary-container": "#f59e0b",
+                      "surface-dim": "#cbdbf5",
+                      "secondary-container": "#dae2fd",
+                      "surface-container-highest": "#d3e4fe",
+                      "inverse-surface": "#213145",
+                      "tertiary-fixed": "#c5e7ff",
+                      "error": "#ba1a1a",
+                      "on-background": "#0b1c30",
+                      "tertiary": "#00658b"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "container-max": "1200px",
+                      "margin-mobile": "16px",
+                      "padding-card": "24px",
+                      "unit": "4px",
+                      "gutter": "24px"
+              },
+              "fontFamily": {
+                      "body-sm": [
+                              "Geist"
+                      ],
+                      "label-caps": [
+                              "Geist"
+                      ],
+                      "h2": [
+                              "Geist"
+                      ],
+                      "h3": [
+                              "Geist"
+                      ],
+                      "h1": [
+                              "Geist"
+                      ],
+                      "body-base": [
+                              "Geist"
+                      ],
+                      "h1-mobile": [
+                              "Geist"
+                      ]
+              },
+              "fontSize": {
+                      "body-sm": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "label-caps": [
+                              "12px",
+                              {
+                                      "lineHeight": "16px",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "h2": [
+                              "30px",
+                              {
+                                      "lineHeight": "36px",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "h3": [
+                              "24px",
+                              {
+                                      "lineHeight": "32px",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "h1": [
+                              "36px",
+                              {
+                                      "lineHeight": "40px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "body-base": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "h1-mobile": [
+                              "28px",
+                              {
+                                      "lineHeight": "32px",
+                                      "fontWeight": "700"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+      </script>
+</head>
+<body class="bg-background min-h-screen text-on-surface font-body-base flex text-body-base">
+<!-- SideNavBar -->
+<aside class="bg-surface-container-lowest border-r border-outline-variant hidden lg:flex flex-col fixed left-0 top-0 h-full p-4 w-64 z-50">
+<div class="flex items-center gap-3 mb-8 px-2">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">restaurant</span>
+<span class="font-h2 text-h2 font-bold text-primary tracking-tight">RecipeBox</span>
+</div>
+<div class="px-2 mb-6">
+<p class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-wider">Premium Culinary Tools</p>
+</div>
+<nav class="flex-1 flex flex-col gap-2">
+<a class="flex items-center gap-3 px-3 py-2 text-on-surface-variant hover:bg-surface-container rounded-lg transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="receipt_long">receipt_long</span>
+<span class="font-body-base text-body-base">All Recipes</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-on-surface-variant hover:bg-surface-container rounded-lg transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="favorite">favorite</span>
+<span class="font-body-base text-body-base">Favorites</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-primary bg-primary-fixed-dim/20 rounded-lg font-semibold scale-[0.99] transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="menu_book" style="font-variation-settings: 'FILL' 1;">menu_book</span>
+<span class="font-body-base text-body-base">My Recipes</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-on-surface-variant hover:bg-surface-container rounded-lg transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="category">category</span>
+<span class="font-body-base text-body-base">Categories</span>
+</a>
+</nav>
+<div class="mt-auto flex flex-col gap-2 border-t border-outline-variant pt-4">
+<button class="w-full flex items-center justify-center gap-2 bg-primary text-on-primary py-2 px-4 rounded-lg font-semibold hover:opacity-90 transition-opacity mb-4">
+<span class="material-symbols-outlined text-[20px]">add</span>
+                Add New Recipe
+            </button>
+<a class="flex items-center gap-3 px-3 py-2 text-on-surface-variant hover:bg-surface-container rounded-lg transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span class="font-body-base text-body-base">Settings</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-on-surface-variant hover:bg-surface-container rounded-lg transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="dark_mode">dark_mode</span>
+<span class="font-body-base text-body-base">Theme Toggle</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-on-surface-variant hover:bg-surface-container rounded-lg transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="help">help</span>
+<span class="font-body-base text-body-base">Help Center</span>
+</a>
+</div>
+</aside>
+<!-- TopNavBar (Mobile) -->
+<header class="bg-surface/80 backdrop-blur-md lg:hidden sticky top-0 w-full z-50 flex justify-between items-center px-4 py-3 border-b border-outline-variant">
+<span class="font-h3-mobile text-h3-mobile font-bold text-primary">RecipeBox</span>
+<div class="flex items-center gap-4">
+<button class="text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+</button>
+<button class="text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-1 lg:ml-64 flex flex-col min-h-screen">
+<!-- Page Header -->
+<div class="px-6 py-8 md:px-10 md:py-12 border-b border-outline-variant bg-surface-container-lowest">
+<div class="max-w-container-max mx-auto flex flex-col md:flex-row md:items-center justify-between gap-4">
+<div>
+<h1 class="font-h1 text-h1 text-on-surface mb-2">My Recipes</h1>
+<p class="font-body-base text-body-base text-on-surface-variant">Manage recipes you've created.</p>
+</div>
+<button class="flex items-center justify-center gap-2 bg-primary-container text-on-primary-container py-2.5 px-6 rounded-lg font-semibold hover:opacity-90 transition-opacity shadow-sm self-start md:self-auto">
+<span class="material-symbols-outlined text-[20px]">add</span>
+                    Add Recipe
+                </button>
+</div>
+</div>
+<!-- Recipe Grid -->
+<div class="flex-1 p-6 md:p-10 max-w-container-max mx-auto w-full">
+<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6">
+<!-- Recipe Card 1 -->
+<div class="group bg-surface-container-lowest border border-outline-variant rounded-lg overflow-hidden flex flex-col hover:shadow-[0_10px_15px_-3px_rgb(0_0_0_/_0.1)] transition-shadow duration-300">
+<div class="relative h-48 w-full bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="A close up, high quality, professionally lit food photography shot of a perfectly baked homemade lasagna in a white ceramic dish. The cheese is golden brown and bubbly, with fresh basil leaves on top. The setting is a clean, modern kitchen counter with a light marble texture. The lighting is bright and warm, creating an inviting culinary aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAPeAVu0rHkMJjb9jIo7CtjjB_wVJrf2xwxjtz7IOYVHVffeaTpE851Ln_-5QahQiaizHY7fuRt3zLPoMSTVWwOCuU1Lj20tQhK_KfJV3tBc-O8QZT0jCldpW8vd4EKj141DoM4H9Hla3DRIQzWbre2_aw1EaIyH51tCAklsylSdvtECwqA-X_k2CspqGiieOOzA0u1MSr0WPqkAVpGkObVRwg3jykdz-ybUF_bf-hiGakBCvt8QZ16"/>
+<div class="absolute top-3 left-3 flex gap-2">
+<span class="bg-primary/90 text-on-primary font-label-caps text-label-caps px-2.5 py-1 rounded-full backdrop-blur-sm border border-primary-fixed/20 shadow-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">person</span>
+                                User Created
+                            </span>
+</div>
+<div class="absolute top-3 right-3">
+<button class="bg-surface-container-lowest/80 text-on-surface p-1.5 rounded-full backdrop-blur-sm hover:bg-surface-container-lowest transition-colors shadow-sm group/menu relative" onclick="document.getElementById('menu-1').classList.toggle('hidden')">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+<!-- Dropdown Menu -->
+<div class="hidden absolute right-0 mt-2 w-48 bg-surface-container-lowest border border-outline-variant rounded-lg shadow-[0_10px_15px_-3px_rgb(0_0_0_/_0.1)] py-1 z-10" id="menu-1">
+<button class="w-full text-left px-4 py-2 font-body-sm text-body-sm text-on-surface hover:bg-surface-container flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">visibility</span> View
+                                </button>
+<button class="w-full text-left px-4 py-2 font-body-sm text-body-sm text-on-surface hover:bg-surface-container flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">edit</span> Edit
+                                </button>
+<button class="w-full text-left px-4 py-2 font-body-sm text-body-sm text-error hover:bg-error-container flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">delete</span> Delete
+                                </button>
+</div>
+</div>
+</div>
+<div class="p-padding-card flex-1 flex flex-col">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-h3 text-h3 text-on-surface line-clamp-1">Classic Homemade Lasagna</h3>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-4 line-clamp-2">Layers of rich meat sauce, creamy ricotta, and perfectly melted mozzarella cheese.</p>
+<div class="mt-auto flex items-center gap-4 text-on-surface-variant font-body-sm text-body-sm">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">schedule</span>
+<span>1h 30m</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">restaurant_menu</span>
+<span>Main</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Recipe Card 2 -->
+<div class="group bg-surface-container-lowest border border-outline-variant rounded-lg overflow-hidden flex flex-col hover:shadow-[0_10px_15px_-3px_rgb(0_0_0_/_0.1)] transition-shadow duration-300">
+<div class="relative h-48 w-full bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="A top-down, high quality food photography shot of freshly baked chocolate chip cookies on a wire cooling rack. The cookies are perfectly golden with gooey chocolate chunks. A glass of cold milk is partially visible in the background. The lighting is soft and natural, suggesting a bright, modern kitchen setting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB_1wBLlk-CWyEgPdVcPOke-UeXG4dB6d27n7w-rbc4YXjadlBJ9YDFjOOyLE9jW8bTvRUZqkHidLWLOyYsKnUiVoUTpcJj-OzV-ngsBtcUarVQL5b1myOrhgw9gbcNNkwzovkX-ctWsaaDYGXmFlR0oiAFVckTzQuaWwmeUDHOxLNwGECI1eglHwjbUgUcUksTgD5JN1117uDInq30fopZvXKFYxMZAkMR_CcXVfuJQ33yoHzPctXL"/>
+<div class="absolute top-3 left-3 flex gap-2">
+<span class="bg-primary/90 text-on-primary font-label-caps text-label-caps px-2.5 py-1 rounded-full backdrop-blur-sm border border-primary-fixed/20 shadow-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">person</span>
+                                User Created
+                            </span>
+</div>
+<div class="absolute top-3 right-3">
+<button class="bg-surface-container-lowest/80 text-on-surface p-1.5 rounded-full backdrop-blur-sm hover:bg-surface-container-lowest transition-colors shadow-sm relative" onclick="document.getElementById('menu-2').classList.toggle('hidden')">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+<!-- Dropdown Menu -->
+<div class="hidden absolute right-0 mt-2 w-48 bg-surface-container-lowest border border-outline-variant rounded-lg shadow-[0_10px_15px_-3px_rgb(0_0_0_/_0.1)] py-1 z-10" id="menu-2">
+<button class="w-full text-left px-4 py-2 font-body-sm text-body-sm text-on-surface hover:bg-surface-container flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">visibility</span> View
+                                </button>
+<button class="w-full text-left px-4 py-2 font-body-sm text-body-sm text-on-surface hover:bg-surface-container flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">edit</span> Edit
+                                </button>
+<button class="w-full text-left px-4 py-2 font-body-sm text-body-sm text-error hover:bg-error-container flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">delete</span> Delete
+                                </button>
+</div>
+</div>
+</div>
+<div class="p-padding-card flex-1 flex flex-col">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-h3 text-h3 text-on-surface line-clamp-1">Grandma's Cookies</h3>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-4 line-clamp-2">The secret family recipe for the chewiest, most perfect chocolate chip cookies.</p>
+<div class="mt-auto flex items-center gap-4 text-on-surface-variant font-body-sm text-body-sm">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">schedule</span>
+<span>45m</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">cookie</span>
+<span>Dessert</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest border-t border-outline-variant w-full py-8 px-6 mt-auto flex flex-col md:flex-row justify-between items-center gap-4 z-10">
+<div class="flex flex-col items-center md:items-start gap-1">
+<span class="font-h3 text-h3 font-bold text-primary">RecipeBox</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">© 2024 RecipeBox. All rights reserved.</span>
+</div>
+<div class="flex items-center gap-6">
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Privacy Policy</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Terms of Service</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Contact Us</a>
+</div>
+</footer>
+</main>
+<script>
+        // Simple click outside to close menus
+        document.addEventListener('click', function(event) {
+            const menus = ['menu-1', 'menu-2'];
+            menus.forEach(menuId => {
+                const menu = document.getElementById(menuId);
+                const button = menu.previousElementSibling;
+                if (!menu.contains(event.target) && !button.contains(event.target)) {
+                    menu.classList.add('hidden');
+                }
+            });
+        });
+    </script>
+</body></html>

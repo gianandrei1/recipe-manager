@@ -1,0 +1,381 @@
+[
+  {
+    "id": "1",
+    "title": "Classic Homemade Lasagna",
+    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuAPeAVu0rHkMJjb9jIo7CtjjB_wVJrf2xwxjtz7IOYVHVffeaTpE851Ln_-5QahQiaizHY7fuRt3zLPoMSTVWwOCuU1Lj20tQhK_KfJV3tBc-O8QZT0jCldpW8vd4EKj141DoM4H9Hla3DRIQzWbre2_aw1EaIyH51tCAklsylSdvtECwqA-X_k2CspqGiieOOzA0u1MSr0WPqkAVpGkObVRwg3jykdz-ybUF_bf-hiGakBCvt8QZ16",
+    "category": "Main",
+    "cookingTime": "1h 30m",
+    "servings": 8,
+    "ingredients": [
+      "1 lb ground beef",
+      "1/2 lb Italian sausage",
+      "1 onion, diced",
+      "2 cloves garlic, minced",
+      "1 (28 oz) can crushed tomatoes",
+      "2 (6 oz) cans tomato paste",
+      "1/2 cup water",
+      "2 tbsp white sugar",
+      "1 1/2 tsp dried basil leaves",
+      "1/2 tsp fennel seeds",
+      "1 tsp Italian seasoning",
+      "1 1/2 tsp salt, divided, or to taste",
+      "1/4 tsp ground black pepper",
+      "4 tbsp chopped fresh parsley",
+      "12 lasagna noodles",
+      "16 ounces ricotta cheese",
+      "1 egg",
+      "3/4 pound mozzarella cheese, sliced",
+      "3/4 cup grated Parmesan cheese"
+    ],
+    "instructions": [
+      "In a Dutch oven, cook sausage, ground beef, onion, and garlic over medium heat until well browned. Stir in crushed tomatoes, tomato paste, tomato sauce, and water. Season with sugar, basil, fennel seeds, Italian seasoning, 1 teaspoon salt, pepper, and 2 tablespoons parsley. Simmer, covered, for about 1 1/2 hours, stirring occasionally.",
+      "Bring a large pot of lightly salted water to a boil. Cook lasagna noodles in boiling water for 8 to 10 minutes. Drain noodles, and rinse with cold water. In a mixing bowl, combine ricotta cheese with egg, remaining parsley, and 1/2 teaspoon salt.",
+      "Preheat oven to 375 degrees F (190 degrees C).",
+      "To assemble, spread 1 1/2 cups of meat sauce in the bottom of a 9x13-inch baking dish. Arrange 6 noodles lengthwise over meat sauce. Spread with one half of the ricotta cheese mixture. Top with a third of mozzarella cheese slices. Spoon 1 1/2 cups meat sauce over mozzarella, and sprinkle with 1/4 cup Parmesan cheese. Repeat layers, and top with remaining mozzarella and Parmesan cheese. Cover with foil: to prevent sticking, either spray foil with cooking spray, or make sure the foil does not touch the cheese.",
+      "Bake in preheated oven for 25 minutes. Remove foil, and bake an additional 25 minutes. Cool for 15 minutes before serving."
+    ]
+  },
+  {
+    "id": "2",
+    "title": "Grandma's Cookies",
+    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuB_1wBLlk-CWyEgPdVcPOke-UeXG4dB6d27n7w-rbc4YXjadlBJ9YDFjOOyLE9jW8bTvRUZqkHidLWLOyYsKnUiVoUTpcJj-OzV-ngsBtcUarVQL5b1myOrhgw9gbcNNkwzovkX-ctWsaaDYGXmFlR0oiAFVckTzQuaWwmeUDHOxLNwGECI1eglHwjbUgUcUksTgD5JN1117uDInq30fopZvXKFYxMZAkMR_CcXVfuJQ33yoHzPctXL",
+    "category": "Dessert",
+    "cookingTime": "45m",
+    "servings": 24,
+    "ingredients": [
+      "1 cup butter, softened",
+      "1 cup white sugar",
+      "1 cup packed brown sugar",
+      "2 eggs",
+      "2 teaspoons vanilla extract",
+      "1 teaspoon baking soda",
+      "2 teaspoons hot water",
+      "1/2 teaspoon salt",
+      "3 cups all-purpose flour",
+      "2 cups semisweet chocolate chips",
+      "1 cup chopped walnuts"
+    ],
+    "instructions": [
+      "Preheat oven to 350 degrees F (175 degrees C).",
+      "Cream together the butter, white sugar, and brown sugar until smooth. Beat in the eggs one at a time, then stir in the vanilla. Dissolve baking soda in hot water. Add to batter along with salt. Stir in flour, chocolate chips, and nuts.",
+      "Drop by large spoonfuls onto ungreased pans.",
+      "Bake for about 10 minutes in the preheated oven, or until edges are nicely browned."
+    ]
+  },
+  {
+    "id": "3",
+    "title": "Spicy Chicken Curry",
+    "image": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    "category": "Main",
+    "cookingTime": "50m",
+    "servings": 4,
+    "ingredients": [
+      "1.5 lbs chicken breast, cubed",
+      "2 tbsp curry powder",
+      "1 can coconut milk",
+      "1 large onion, chopped",
+      "3 cloves garlic, minced",
+      "1 tbsp ginger, grated",
+      "2 tbsp olive oil",
+      "Salt to taste"
+    ],
+    "instructions": [
+      "Heat oil in a large pan over medium heat.",
+      "Sauté onions, garlic, and ginger until soft.",
+      "Add chicken and cook until browned on all sides.",
+      "Stir in curry powder and cook for 1 minute.",
+      "Pour in coconut milk and simmer for 20 minutes."
+    ]
+  },
+  {
+    "id": "4",
+    "title": "Vegetarian Pad Thai",
+    "image": "https://images.unsplash.com/photo-1559314809-0d155014e29e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    "category": "Main",
+    "cookingTime": "30m",
+    "servings": 2,
+    "ingredients": [
+      "8 oz rice noodles",
+      "2 tbsp tamarind paste",
+      "1 tbsp soy sauce",
+      "2 cups bean sprouts",
+      "1/2 cup crushed peanuts",
+      "2 eggs, beaten",
+      "1 block firm tofu, cubed",
+      "2 green onions, chopped"
+    ],
+    "instructions": [
+      "Soak rice noodles in warm water until soft, then drain.",
+      "In a wok, scramble the eggs, then set aside.",
+      "Cook tofu until crispy. Add noodles, tamarind paste, and soy sauce.",
+      "Toss everything together with bean sprouts and green onions.",
+      "Garnish with crushed peanuts before serving."
+    ]
+  },
+  {
+    "id": "5",
+    "title": "Creamy Mushroom Risotto",
+    "image": "https://images.unsplash.com/photo-1476124369491-e7addf5db371?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    "category": "Main",
+    "cookingTime": "45m",
+    "servings": 4,
+    "ingredients": [
+      "1 cup Arborio rice",
+      "4 cups vegetable broth",
+      "1 lb mushrooms, sliced",
+      "1/2 cup dry white wine",
+      "1 onion, finely chopped",
+      "2 cloves garlic, minced",
+      "1/2 cup grated Parmesan cheese",
+      "2 tbsp butter",
+      "2 tbsp olive oil"
+    ],
+    "instructions": [
+      "Warm the broth in a saucepan.",
+      "In a large heavy-bottomed pot, sauté mushrooms in 1 tbsp olive oil until browned. Remove and set aside.",
+      "Add remaining oil and butter to the pot. Sauté onion and garlic until translucent.",
+      "Stir in rice and toast for 2 minutes. Pour in wine and stir until absorbed.",
+      "Add broth 1/2 cup at a time, stirring constantly until absorbed before adding more.",
+      "Stir in cooked mushrooms and Parmesan cheese. Serve immediately."
+    ]
+  },
+  {
+    "id": "6",
+    "title": "Fresh Greek Salad",
+    "image": "https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    "category": "Salad",
+    "cookingTime": "15m",
+    "servings": 4,
+    "ingredients": [
+      "2 cucumbers, sliced",
+      "4 tomatoes, cut into wedges",
+      "1 red onion, thinly sliced",
+      "1/2 cup Kalamata olives",
+      "1 block feta cheese, cubed",
+      "1/4 cup extra virgin olive oil",
+      "2 tbsp red wine vinegar",
+      "1 tsp dried oregano",
+      "Salt and pepper to taste"
+    ],
+    "instructions": [
+      "In a large bowl, combine cucumbers, tomatoes, red onion, and olives.",
+      "In a small jar, shake together olive oil, red wine vinegar, oregano, salt, and pepper.",
+      "Pour dressing over the salad and toss gently.",
+      "Top with feta cheese cubes before serving."
+    ]
+  },
+  {
+    "id": "7",
+    "title": "Grilled Salmon with Asparagus",
+    "image": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    "category": "Main",
+    "cookingTime": "25m",
+    "servings": 2,
+    "ingredients": [
+      "2 salmon fillets",
+      "1 bunch asparagus, trimmed",
+      "2 tbsp olive oil",
+      "1 lemon, halved",
+      "2 cloves garlic, minced",
+      "Salt and pepper"
+    ],
+    "instructions": [
+      "Preheat grill to medium-high heat.",
+      "Toss asparagus in 1 tbsp olive oil, minced garlic, salt, and pepper.",
+      "Rub salmon fillets with remaining olive oil, salt, and pepper.",
+      "Grill salmon for 4-5 minutes per side until it flakes easily.",
+      "Grill asparagus for 5-7 minutes until tender.",
+      "Serve salmon and asparagus with a squeeze of fresh lemon."
+    ]
+  },
+  {
+    "id": "8",
+    "title": "Classic Beef Burgers",
+    "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    "category": "Main",
+    "cookingTime": "20m",
+    "servings": 4,
+    "ingredients": [
+      "1.5 lbs ground beef (80/20)",
+      "4 hamburger buns",
+      "4 slices cheddar cheese",
+      "1 tomato, sliced",
+      "4 leaves lettuce",
+      "1 red onion, sliced",
+      "Salt and pepper",
+      "Ketchup and mustard"
+    ],
+    "instructions": [
+      "Divide ground beef into 4 equal portions and form into patties.",
+      "Season patties generously with salt and pepper on both sides.",
+      "Preheat grill or skillet to medium-high heat. Cook patties for about 4-5 minutes per side for medium doneness.",
+      "Add cheese slices during the last minute of cooking to melt.",
+      "Toast buns lightly.",
+      "Assemble burgers with lettuce, tomato, onion, and condiments."
+    ]
+  },
+  {
+    "id": "9",
+    "title": "Breakfast Avocado Toast",
+    "image": "https://images.unsplash.com/photo-1541519227354-08fa5d50c44d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    "category": "Breakfast",
+    "cookingTime": "10m",
+    "servings": 1,
+    "ingredients": [
+      "2 slices sourdough bread",
+      "1 ripe avocado",
+      "2 eggs",
+      "1 tsp Everything Bagel seasoning",
+      "1 tsp lemon juice",
+      "Salt and pepper"
+    ],
+    "instructions": [
+      "Toast the sourdough bread slices until golden brown.",
+      "In a small bowl, mash the avocado with lemon juice, salt, and pepper.",
+      "Cook eggs to your preference (fried, poached, or scrambled).",
+      "Spread mashed avocado evenly on the toast.",
+      "Top with eggs and sprinkle with Everything Bagel seasoning."
+    ]
+  },
+  {
+    "id": "10",
+    "title": "Margherita Pizza",
+    "image": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    "category": "Main",
+    "cookingTime": "25m",
+    "servings": 2,
+    "ingredients": [
+      "1 pizza dough ball",
+      "1/2 cup pizza sauce",
+      "8 oz fresh mozzarella, sliced",
+      "Fresh basil leaves",
+      "2 tbsp olive oil",
+      "Salt and pepper"
+    ],
+    "instructions": [
+      "Preheat oven to 475°F (245°C) with a pizza stone if available.",
+      "Roll out dough on a lightly floured surface.",
+      "Spread pizza sauce evenly over the dough.",
+      "Arrange mozzarella slices on top.",
+      "Bake for 10-12 minutes until crust is golden and cheese is bubbly.",
+      "Remove from oven, top with fresh basil, and drizzle with olive oil before serving."
+    ]
+  },
+  {
+    "id": "11",
+    "title": "Creamy Tomato Basil Soup",
+    "image": "https://images.unsplash.com/photo-1547592180-85f173990554?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    "category": "Soup",
+    "cookingTime": "40m",
+    "servings": 4,
+    "ingredients": [
+      "2 lbs fresh tomatoes, halved",
+      "1 onion, chopped",
+      "3 cloves garlic",
+      "1/2 cup fresh basil leaves",
+      "1/2 cup heavy cream",
+      "2 cups vegetable broth",
+      "3 tbsp olive oil",
+      "Salt and pepper"
+    ],
+    "instructions": [
+      "Preheat oven to 400°F (200°C).",
+      "Place tomatoes, onion, and garlic on a baking sheet. Drizzle with olive oil, salt, and pepper.",
+      "Roast for 30 minutes until soft and caramelized.",
+      "Transfer roasted vegetables to a blender. Add fresh basil and vegetable broth. Blend until smooth.",
+      "Pour into a pot, stir in heavy cream, and heat gently before serving."
+    ]
+  },
+  {
+    "id": "12",
+    "title": "Crispy Chicken Tacos",
+    "image": "https://images.unsplash.com/photo-1565299585323-38d6b0865b47?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    "category": "Main",
+    "cookingTime": "35m",
+    "servings": 3,
+    "ingredients": [
+      "1 lb chicken breast",
+      "1 packet taco seasoning",
+      "8 small corn tortillas",
+      "1/2 cup shredded cheese",
+      "1/4 cup sour cream",
+      "1/4 cup salsa",
+      "1 tbsp vegetable oil"
+    ],
+    "instructions": [
+      "Cook chicken breast in a skillet until done. Shred the chicken using two forks.",
+      "Return chicken to the skillet, add taco seasoning and 1/4 cup water. Simmer until thickened.",
+      "Warm tortillas in a dry skillet.",
+      "Assemble tacos with chicken, cheese, salsa, and a dollop of sour cream."
+    ]
+  },
+  {
+    "id": "13",
+    "title": "Chocolate Brownies",
+    "image": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    "category": "Dessert",
+    "cookingTime": "45m",
+    "servings": 9,
+    "ingredients": [
+      "1/2 cup butter, melted",
+      "1 cup white sugar",
+      "2 eggs",
+      "1 tsp vanilla extract",
+      "1/3 cup cocoa powder",
+      "1/2 cup all-purpose flour",
+      "1/4 tsp salt",
+      "1/4 tsp baking powder"
+    ],
+    "instructions": [
+      "Preheat oven to 350°F (175°C). Grease and flour an 8-inch square pan.",
+      "In a large bowl, mix melted butter, sugar, eggs, and vanilla until well blended.",
+      "Combine cocoa, flour, salt, and baking powder. Stir into the butter mixture.",
+      "Spread batter evenly into the prepared pan.",
+      "Bake for 25-30 minutes. Let cool before cutting."
+    ]
+  },
+  {
+    "id": "14",
+    "title": "Garlic Butter Shrimp Pasta",
+    "image": "https://images.unsplash.com/photo-1563379926898-05f4575a45d8?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    "category": "Main",
+    "cookingTime": "25m",
+    "servings": 4,
+    "ingredients": [
+      "8 oz spaghetti",
+      "1 lb large shrimp, peeled and deveined",
+      "4 tbsp butter",
+      "4 cloves garlic, minced",
+      "1/4 cup fresh parsley, chopped",
+      "1/4 cup grated Parmesan cheese",
+      "Salt and red pepper flakes"
+    ],
+    "instructions": [
+      "Cook spaghetti according to package directions. Drain and set aside.",
+      "In a large skillet, melt butter over medium heat.",
+      "Add garlic and red pepper flakes. Cook for 1 minute until fragrant.",
+      "Add shrimp and cook for 2-3 minutes per side until pink.",
+      "Toss cooked pasta into the skillet with parsley and Parmesan cheese. Serve immediately."
+    ]
+  },
+  {
+    "id": "15",
+    "title": "Mixed Berry Smoothie",
+    "image": "/mixed_berry_smoothie.jpg",
+    "category": "Drink",
+    "cookingTime": "5m",
+    "servings": 2,
+    "ingredients": [
+      "1 cup frozen mixed berries",
+      "1 banana",
+      "1 cup almond milk",
+      "1/2 cup Greek yogurt",
+      "1 tbsp honey"
+    ],
+    "instructions": [
+      "Add all ingredients to a blender.",
+      "Blend on high until smooth.",
+      "Pour into glasses and serve immediately."
+    ]
+  }
+]
